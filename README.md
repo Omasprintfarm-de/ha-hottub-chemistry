@@ -40,7 +40,7 @@ A complete Home Assistant dashboard and automation package for managing hot tub 
 
 | Item | Details |
 |---|---|
-| Sensor | GIDIGI 8-in-1 WiFi Water Quality Monitor (pH, ORP, TDS, EC, salinity, temperature) |
+| Sensor | GIDIGI 8-in-1 WiFi Water Quality Monitor (pH, ORP, TDS, EC, salinity, temperature) -> https://link.amazon/B00zFFTY8 |
 | Integration | Tuya / Smart Life → Home Assistant via Tuya integration |
 | Hot tub volume | 1200 liters |
 
